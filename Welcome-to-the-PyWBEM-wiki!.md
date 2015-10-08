@@ -1,4 +1,4 @@
-## Download
+### Download
 
 You can find the latest distribution archives in the [`dist`](https://github.com/pywbem/pywbem/tree/master/dist) subtree.
 
