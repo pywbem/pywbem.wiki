@@ -1,8 +1,6 @@
-Welcome to the pywbem wiki!
+**You can find the latest distribution archives in the [`dist`](https://github.com/pywbem/pywbem/tree/master/dist) subtree.**
 
-You can find the latest distribution archives in the [`dist`](https://github.com/pywbem/pywbem/tree/master/dist) subtree.
-
-The distribution archives have an INSTALL file inside, describing how to install pywbem.
+The distribution archives have an `INSTALL` file inside, describing how to install pywbem.
 
 Starting with version 0.8.0, the following convention is used for the version shown in the file names of the distribution archives:
 
